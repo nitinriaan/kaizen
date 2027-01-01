@@ -64,4 +64,6 @@ A personal, mobile-first fitness & 16-week transformation tracking app built on 
 
 ## Status
 
-Currently in **Planning & Documentation** (Phase 0 complete). Next up: **Phase 1 — Foundation & Repo Scaffolding**.
+- **Phase 0 (Docs & Planning):** Complete
+- **Phase 1 (Foundation & Repo Scaffolding):** Complete — Next.js App Router, TypeScript, Tailwind v4, KAIZEN theme tokens, PWA manifest & icons, desktop sidebar + mobile bottom nav, and all 9 routes
+- **Next up:** **Phase 2 — Database, Auth & $0 Infrastructure** (Supabase Free, Drizzle ORM, RLS, Vercel Hobby & keep-alive cron)
