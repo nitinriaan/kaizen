@@ -48,6 +48,7 @@ A personal, mobile-first fitness & 16-week transformation tracking app built on 
 - [DATABASE.md](./DATABASE.md) — Complete PostgreSQL schema, relationships, indexes & key queries
 - [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md) — Brand identity, colors, typography, layout shell & chart rules
 - [FREE_TIER_GUIDE.md](./FREE_TIER_GUIDE.md) — $0 guardrails, WebP compression, keep-alive cron & backup plan
+- [SUPABASE_SETUP.md](./SUPABASE_SETUP.md) — 5-minute Supabase Free + Vercel Hobby deployment checklist
 
 ---
 
@@ -66,4 +67,5 @@ A personal, mobile-first fitness & 16-week transformation tracking app built on 
 
 - **Phase 0 (Docs & Planning):** Complete
 - **Phase 1 (Foundation & Repo Scaffolding):** Complete — Next.js App Router, TypeScript, Tailwind v4, KAIZEN theme tokens, PWA manifest & icons, desktop sidebar + mobile bottom nav, and all 9 routes
-- **Next up:** **Phase 2 — Database, Auth & $0 Infrastructure** (Supabase Free, Drizzle ORM, RLS, Vercel Hobby & keep-alive cron)
+- **Phase 2 (Database, Auth & $0 Infrastructure):** Code complete — 20-table Drizzle schema & initial migration, `src/db/rls.sql`, exercise seed script, Supabase Auth (`/login`, `/signup`, `/auth/callback`, `/auth/signout`, `src/proxy.ts`), `/api/health`, keep-alive GitHub Action, `.env.example` & `SUPABASE_SETUP.md`
+- **Next up:** Connect your free Supabase + Vercel keys, then start **Phase 3 — 16-Week Cycle & Goals Module**
